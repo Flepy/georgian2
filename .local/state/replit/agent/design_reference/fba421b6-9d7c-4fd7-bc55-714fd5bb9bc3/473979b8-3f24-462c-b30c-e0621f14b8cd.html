@@ -1,0 +1,583 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Georgian Point - Authentic Georgian Cuisine in Baku</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'georgian-red': '#8B2635',
+                        'georgian-gold': '#D4AF37',
+                        'georgian-burgundy': '#722F37',
+                        'warm-cream': '#FAF7F0',
+                        'stone-gray': '#8B8680'
+                    },
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'body': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="font-body text-gray-800 bg-warm-cream">
+
+    <!-- @COMPONENT: Navigation -->
+    <nav class="fixed top-0 w-full bg-warm-cream/95 backdrop-blur-sm z-50 border-b border-georgian-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="font-display text-2xl font-bold text-georgian-red">Georgian Point</h1>
+                        <p class="text-xs text-stone-gray -mt-1">ქართული სახლი</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-georgian-red hover:text-georgian-burgundy transition-colors font-medium">Home</a>
+                        <a href="#about" class="text-gray-700 hover:text-georgian-red transition-colors font-medium">About</a>
+                        <a href="#menu" class="text-gray-700 hover:text-georgian-red transition-colors font-medium">Menu</a>
+                        <a href="#gallery" class="text-gray-700 hover:text-georgian-red transition-colors font-medium">Gallery</a>
+                        <a href="#contact" class="text-gray-700 hover:text-georgian-red transition-colors font-medium">Contact</a>
+                    </div>
+                </div>
+
+                <div class="flex items-center space-x-4">
+                    <!-- Language Toggle -->
+                    <div class="flex items-center bg-white rounded-lg p-1">
+                        <button class="px-3 py-1 text-sm font-medium bg-georgian-red text-white rounded">EN</button>
+                        <button class="px-3 py-1 text-sm font-medium text-gray-600 hover:text-georgian-red">ქარ</button>
+                    </div>
+                    
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden">
+                        <button class="text-gray-700 hover:text-georgian-red">
+                            <i class="fas fa-bars text-xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Hero background image - elegant Georgian restaurant interior -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&h=1380" 
+                 alt="Elegant restaurant interior with warm lighting" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-georgian-burgundy/60"></div>
+        </div>
+        
+        <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
+            <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Welcome to<br>
+                <span class="text-georgian-gold">Georgian Point</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-200 max-w-2xl mx-auto leading-relaxed">
+                Experience the authentic flavors of Georgia in the heart of Baku. A culinary journey through centuries of tradition.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-georgian-gold hover:bg-yellow-500 text-georgian-burgundy px-8 py-4 rounded-lg font-semibold text-lg transition-colors">
+                    View Our Menu
+                </button>
+                <button class="border-2 border-georgian-gold text-georgian-gold hover:bg-georgian-gold hover:text-georgian-burgundy px-8 py-4 rounded-lg font-semibold text-lg transition-colors">
+                    Learn Our Story
+                </button>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-display text-4xl md:text-5xl font-bold text-georgian-red mb-6">
+                        Our Story
+                    </h2>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        Georgian Point was born from a passion for sharing the rich culinary heritage of Georgia. Located in the vibrant city of Baku, Azerbaijan, we bring you authentic Georgian flavors passed down through generations.
+                    </p>
+                    <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                        Our chefs use traditional recipes and the finest ingredients to create dishes that transport you to the rolling hills and ancient vineyards of Georgia. Every meal is a celebration of Georgian hospitality and culture.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-georgian-gold mb-2">15+</div>
+                            <div class="text-gray-600">Years of Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-georgian-gold mb-2">100+</div>
+                            <div class="text-gray-600">Traditional Recipes</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Traditional Georgian restaurant atmosphere -->
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&h=980" 
+                         alt="Traditional Georgian restaurant with authentic decor" 
+                         class="w-full h-96 object-cover rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-6 -right-6 bg-georgian-red text-white p-6 rounded-2xl shadow-xl">
+                        <div class="text-center">
+                            <i class="fas fa-star text-georgian-gold text-2xl mb-2"></i>
+                            <div class="font-bold text-lg">4.9/5</div>
+                            <div class="text-sm">Customer Rating</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: About Section -->
+
+    <!-- @COMPONENT: Menu Section -->
+    <section id="menu" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold text-georgian-red mb-6">
+                    Our Menu
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Discover authentic Georgian cuisine crafted with traditional recipes and the finest ingredients
+                </p>
+            </div>
+
+            <!-- Menu Categories -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Appetizers -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <!-- Traditional Georgian appetizers -->
+                    <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&h=600" 
+                         alt="Georgian appetizers featuring khachapuri and traditional breads" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-display text-2xl font-bold text-georgian-red mb-4">Appetizers</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Khachapuri Adjarian</h4>
+                                    <p class="text-sm text-gray-600">Traditional cheese-filled bread</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼18</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Pkhali Assortment</h4>
+                                    <p class="text-sm text-gray-600">Mixed vegetable walnut spreads</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼15</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Satsivi</h4>
+                                    <p class="text-sm text-gray-600">Walnut and garlic sauce with chicken</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼20</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <!-- Traditional Georgian main dishes -->
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&h=600" 
+                         alt="Georgian main course featuring khinkali and traditional meat dishes" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-display text-2xl font-bold text-georgian-red mb-4">Main Courses</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Khinkali (6 pieces)</h4>
+                                    <p class="text-sm text-gray-600">Traditional Georgian dumplings</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼25</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Mtsvadi</h4>
+                                    <p class="text-sm text-gray-600">Grilled meat skewers</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼30</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Chakhokhbili</h4>
+                                    <p class="text-sm text-gray-600">Chicken in tomato and herb sauce</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼28</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts & Beverages -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <!-- Georgian desserts and traditional beverages -->
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&h=600" 
+                         alt="Georgian desserts and traditional wine presentation" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-display text-2xl font-bold text-georgian-red mb-4">Desserts & Drinks</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Churchkhela</h4>
+                                    <p class="text-sm text-gray-600">Traditional candle-shaped candy</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼12</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Georgian Wine</h4>
+                                    <p class="text-sm text-gray-600">Selection of premium Georgian wines</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼35</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Georgian Tea</h4>
+                                    <p class="text-sm text-gray-600">Traditional mountain tea blend</p>
+                                </div>
+                                <span class="text-georgian-gold font-bold">₼8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="bg-georgian-red hover:bg-georgian-burgundy text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors">
+                    View Full Menu
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Menu Section -->
+
+    <!-- @COMPONENT: Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold text-georgian-red mb-6">
+                    Gallery
+                </h2>
+                <p class="text-xl text-gray-600">
+                    A visual journey through our authentic Georgian cuisine and atmosphere
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Gallery images showcasing food, atmosphere, and ingredients -->
+                
+                <!-- Traditional Georgian bread and cheese -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Traditional Georgian khachapuri with melted cheese" 
+                         class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent group-hover:from-black/70 transition-all">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="font-semibold text-lg">Khachapuri Adjarian</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Georgian dumplings (khinkali) -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Traditional Georgian khinkali dumplings with herbs" 
+                         class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent group-hover:from-black/70 transition-all">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="font-semibold text-lg">Traditional Khinkali</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant interior atmosphere -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Cozy restaurant dining area with warm lighting and traditional decor" 
+                         class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent group-hover:from-black/70 transition-all">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="font-semibold text-lg">Dining Atmosphere</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Georgian wine and grape ingredients -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Georgian wine bottles with traditional grapes and vineyard background" 
+                         class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent group-hover:from-black/70 transition-all">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="font-semibold text-lg">Georgian Wine Selection</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Traditional Georgian spices and ingredients -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Traditional Georgian spices, herbs, and cooking ingredients" 
+                         class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent group-hover:from-black/70 transition-all">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="font-semibold text-lg">Fresh Ingredients</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Georgian meat dish presentation -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Traditional Georgian grilled meat dish with vegetables and herbs" 
+                         class="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent group-hover:from-black/70 transition-all">
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="font-semibold text-lg">Grilled Specialties</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Gallery Section -->
+
+    <!-- @COMPONENT: Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold text-georgian-red mb-6">
+                    Visit Us
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Experience authentic Georgian hospitality in the heart of Baku
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div class="bg-white rounded-2xl p-8 shadow-lg">
+                        <h3 class="font-display text-2xl font-bold text-georgian-red mb-6">Contact Information</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-georgian-red text-white p-3 rounded-lg">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Address</h4>
+                                    <p class="text-gray-600">Nizami Street, Baku, Azerbaijan</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-georgian-red text-white p-3 rounded-lg">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Phone</h4>
+                                    <p class="text-gray-600">+994 12 123 45 67</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-georgian-red text-white p-3 rounded-lg">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Email</h4>
+                                    <p class="text-gray-600">info@georgianpoint.az</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-georgian-red text-white p-3 rounded-lg">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Hours</h4>
+                                    <p class="text-gray-600">Daily: 11:00 AM - 11:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-8 border-t border-gray-100">
+                            <h4 class="font-semibold text-gray-800 mb-4">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-georgian-red text-white p-3 rounded-lg hover:bg-georgian-burgundy transition-colors">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-georgian-red text-white p-3 rounded-lg hover:bg-georgian-burgundy transition-colors">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="bg-georgian-red text-white p-3 rounded-lg hover:bg-georgian-burgundy transition-colors">
+                                    <i class="fab fa-tripadvisor"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map and Reservation -->
+                <div class="space-y-8">
+                    <!-- Static Map Placeholder -->
+                    <div class="bg-white rounded-2xl p-8 shadow-lg">
+                        <h3 class="font-display text-2xl font-bold text-georgian-red mb-6">Location</h3>
+                        <div class="bg-gray-200 h-64 rounded-xl flex items-center justify-center">
+                            <div class="text-center text-gray-500">
+                                <i class="fas fa-map text-4xl mb-4"></i>
+                                <p class="text-lg font-medium">Interactive Map</p>
+                                <p class="text-sm">Nizami Street, Baku</p>
+                            </div>
+                        </div>
+                        <!-- TODO: Integrate with actual map service (Google Maps, etc.) -->
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-white rounded-2xl p-8 shadow-lg">
+                        <h3 class="font-display text-2xl font-bold text-georgian-red mb-6">Get in Touch</h3>
+                        <form class="space-y-4" data-mock="true">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-georgian-red focus:border-transparent" placeholder="Your Name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-georgian-red focus:border-transparent" placeholder="your@email.com">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-georgian-red focus:border-transparent" placeholder="Your message..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-georgian-red hover:bg-georgian-burgundy text-white py-3 rounded-lg font-semibold transition-colors">
+                                Send Message
+                            </button>
+                        </form>
+                        <!-- TODO: Implement contact form functionality -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Contact Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-georgian-burgundy text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-display text-2xl font-bold mb-4">Georgian Point</h3>
+                    <p class="text-gray-300 mb-4">
+                        Authentic Georgian cuisine in the heart of Baku. Experience the warmth of Georgian hospitality.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-georgian-gold hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-georgian-gold hover:text-white transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-georgian-gold hover:text-white transition-colors">
+                            <i class="fab fa-tripadvisor text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-georgian-gold transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-georgian-gold transition-colors">About</a></li>
+                        <li><a href="#menu" class="text-gray-300 hover:text-georgian-gold transition-colors">Menu</a></li>
+                        <li><a href="#gallery" class="text-gray-300 hover:text-georgian-gold transition-colors">Gallery</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-georgian-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4">Contact Info</h4>
+                    <div class="space-y-2 text-gray-300">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Nizami Street, Baku</p>
+                        <p><i class="fas fa-phone mr-2"></i>+994 12 123 45 67</p>
+                        <p><i class="fas fa-envelope mr-2"></i>info@georgianpoint.az</p>
+                        <p><i class="fas fa-clock mr-2"></i>Daily: 11:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-georgian-red/30 mt-8 pt-8 text-center">
+                <p class="text-gray-300">
+                    © 2024 Georgian Point. All rights reserved. | Designed with Georgian heritage in mind.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        (function() {
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Navbar scroll effect
+            let lastScrollTop = 0;
+            const navbar = document.querySelector('nav');
+            
+            window.addEventListener('scroll', function() {
+                let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                
+                if (scrollTop > lastScrollTop && scrollTop > 100) {
+                    // Scrolling down
+                    navbar.style.transform = 'translateY(-100%)';
+                } else {
+                    // Scrolling up
+                    navbar.style.transform = 'translateY(0)';
+                }
+                lastScrollTop = scrollTop;
+            });
+
+            // TODO: Implement language switching functionality
+            // TODO: Implement mobile menu toggle
+            // TODO: Implement form submission handling
+            // TODO: Integrate with actual map service
+            // TODO: Add reservation system integration
+        })();
+    </script>
+
+</body>
+</html>
